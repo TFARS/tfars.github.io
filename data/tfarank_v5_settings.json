@@ -476,6 +476,17 @@
       "count": 1,
       "extension": false,
       "dqDatas": []
+    },
+    "01a220b4-a08c-759c-93ab-bd1244b2e2c0": {
+      "tour": {
+        "id": "01a220b4-a08c-759c-93ab-bd1244b2e2c0",
+        "desc": "天格会26年11月月赛",
+        "code": "tian-ge-hui26nian11yue-yue-sai",
+        "date": "2026/11/28 14:10:18"
+      },
+      "count": 1,
+      "extension": false,
+      "dqDatas": []
     }
   },
   "count": 1,
@@ -876,6 +887,12 @@
     "炸破": "TFA1385",
     "Kakafayu": "TFA1386",
     "东海珑音": "TFA1387",
-    "海日罕": "TFA1388"
+    "海日罕": "TFA1388",
+    "一杯冰阔落": "TFA1389",
+    "企企的业": "TFA1390",
+    "3723597136": "TFA1391",
+    "Mayor DJ": "TFA1392",
+    "阿震": "TFA1393",
+    "黄昏才浅": "TFA1394"
   }
 }
