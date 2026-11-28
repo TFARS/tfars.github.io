@@ -474,7 +474,7 @@
         "date": "1970/1/1 8:00:00"
       },
       "count": 1,
-      "extension": false,
+      "extension": true,
       "dqDatas": []
     },
     "01a220b4-a08c-759c-93ab-bd1244b2e2c0": {
@@ -485,7 +485,7 @@
         "date": "2026/11/28 14:10:18"
       },
       "count": 1,
-      "extension": false,
+      "extension": true,
       "dqDatas": []
     }
   },
