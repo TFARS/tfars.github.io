@@ -487,6 +487,17 @@
       "count": 1,
       "extension": true,
       "dqDatas": []
+    },
+    "01a28cdc-3343-7291-b94d-b0da80d61af0": {
+      "tour": {
+        "id": "01a28cdc-3343-7291-b94d-b0da80d61af0",
+        "desc": "天格会26年12月月赛",
+        "code": "tian-ge-hui26nian12yue-yue-sai",
+        "date": "2026/12/19 14:00:00"
+      },
+      "count": 1,
+      "extension": false,
+      "dqDatas": []
     }
   },
   "count": 1,
@@ -893,6 +904,13 @@
     "3723597136": "TFA1391",
     "Mayor DJ": "TFA1392",
     "阿震": "TFA1393",
-    "黄昏才浅": "TFA1394"
+    "黄昏才浅": "TFA1394",
+    "Dc": "TFA1395",
+    "一人时间": "TFA1396",
+    "ENT": "TFA1397",
+    "Boozer": "TFA1398",
+    "市长掰掰": "TFA1399",
+    "老白羊": "TFA1400",
+    "鲁鲁灌伤害": "TFA1401"
   }
 }
