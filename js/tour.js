@@ -126,9 +126,10 @@ document.addEventListener('DOMContentLoaded', async function () {
         }
     }
 
-    // LCQ 检测：若当前赛季没有 LCQ 赛事，则追加"待定"占位行
+    // LCQ 检测：历史赛季（2025 及以前）无 LCQ 赛事时追加"待定"占位行；
+    // 2026 起 LCQ 名额完全由数据（qualifys）提供，不再补占位行
     const hasLCQ = seasonData.tournaments.some(t => /LCQ/i.test(t.desc));
-    if (!hasLCQ) {
+    if (!hasLCQ && seasonData.seasonID <= 2) {
         const lcqRow = finalTbody.insertRow();
         lcqRow.insertCell(0).textContent = '待定';
         lcqRow.insertCell(1).innerHTML = 'TFAAC LCQ 冠军<br>';
